@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.db
+demo_site/
+demo.config.json
+*.egg-info/
+.pytest_cache/

@@ -1,0 +1,17 @@
+[project]
+name = "webwatch"
+version = "1.0.0"
+description = "Monitor web pages daily and alert on text, price, and availability changes."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+selectors = ["beautifulsoup4>=4.12"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+webwatch = "webwatch.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
